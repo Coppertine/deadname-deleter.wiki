@@ -28,23 +28,26 @@ By default (`false`), home path is set to `DRIVELETTER://Users\mod_username` (i.
 Changes how the username is created.
 
 `STEAM` grabs from your Steam username and uses your Steam Level for your email address (i.e. `coppertine11@email`)  
-`CUSTOM` allows the user to set a custom username and email number.  
+`CUSTOM` allows the user to set a custom username and email address.  
 `DEFAULT` uses the username addressed from KinitoPET (not recommended unless you want to change the email domain only)
 
 ***
 
-`CUSTOM_NAME`: string (default: `USER`)  
+`CUSTOM_NAME`: string (default: `USER`)
+
 Changes the username to a custom value  
 **Only works if `REPLACED_NAME` is set to `CUSTOM`**
 
 ***
 
 `CUSTOM_EMAIL_NUM`: string (default: `532`)
-Changes the email number (appears before `@email` in the email address)
+
+Changes the email number (appears before `@email` in the email address)  
 **Only works if `REPLACED_NAME` is set to `CUSTOM`**
 
 ***
 
 `CUSTOM_EMAIL_DOMAIN`: string (default: `email`)
-Changes the email domain (appears after the `@` in the email address)
+
+Changes the email domain (appears after the `@` in the email address)  
 **Only works if `REPLACED_NAME` is set to `CUSTOM`**
